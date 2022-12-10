@@ -1,1 +1,1 @@
-Responsible for summary tables used in publications.
+Responsible for summary tables used in publications. Found in the [Stats tab](https://github.com/biomechOS/Biomech-Analysis-Platform/wiki/Stats-tab) tab.
