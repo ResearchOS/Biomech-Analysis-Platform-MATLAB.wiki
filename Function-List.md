@@ -1,13 +1,25 @@
 List of all of the functions used by this software, split by which tab it corresponds to.
 
-<summary> Projects</summary>
+<details>
+  <summary> Projects</summary>
+</details>
 
-<summary> Import </summary>
+<details>
+  <summary> Import </summary>
+</details>
 
-<summary> Process </summary>
+<details>
+  <summary> Process </summary>
+</details>
 
-<summary> Plot </summary>
+<details>
+  <summary> Plot </summary>
+</details>
 
-<summary> Stats Table</summary>
+<details>
+  <summary> Stats Table</summary>
+</details>
 
-<summary> Publication Table</summary>
+<details>
+  <summary> Publication Table</summary>
+</details>
