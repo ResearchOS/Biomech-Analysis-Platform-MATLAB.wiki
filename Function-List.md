@@ -5,7 +5,7 @@ List of all of the functions used by this software, split by which tab it corres
 </details>
 
 <details>
-  <summary> [Import](https://github.com/biomechOS/Biomech-Analysis-Platform/wiki/Import-tab) </summary>
+  <summary> Import </summary>
 </details>
 
 <details>
